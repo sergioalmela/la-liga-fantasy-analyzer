@@ -31,8 +31,7 @@ export type TeamMasterLookup = Map<
 >
 
 export type ContractResult<T> =
-  | { data: T; error: null }
-  | { data: null; error: string }
+  { data: T; error: null } | { data: null; error: string }
 
 function isRecord(value: unknown): value is JsonRecord {
   return typeof value === 'object' && value !== null && !Array.isArray(value)

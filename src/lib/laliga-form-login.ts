@@ -93,8 +93,7 @@ class CookieJar {
 }
 
 export type PasswordSignInResult =
-  | TokenResult
-  | { status: 'invalid_credentials' }
+  TokenResult | { status: 'invalid_credentials' }
 
 /**
  * Replays LALIGA's own sign-in page server-side: load the authorize page,
